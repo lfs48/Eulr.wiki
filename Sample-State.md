@@ -10,7 +10,7 @@
         authoredCommentIds: [1],
         likedPostIds: [1],
         followerIds: [2]
-        followingIds: [1, 3]
+        followingIds: [2]
       },
     },
     posts: {
@@ -40,28 +40,22 @@
       1: {
         followerId: 1,
         followeeId: 2,
-        type: 'user'
       },
       2: {
         followerId: 2,
         followeeId: 1,
-        type: 'user'
-      },
-      3: {
-        followerId: 1,
-        followeeId: 1,
-        type: 'tag'
-      },
+      }
     },
   },
   ui: {
-    loading: false
+    modal: null,
+    nav: null,
+    postIndex: null
   },
   errors: {
     login: ["Incorrect username/password."],
-    postForm: ["Your post can't be empty."],
   },
   session: { 
-    currentUserId: 1 
+    id: 1 
   }
 }
