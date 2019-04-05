@@ -24,5 +24,5 @@ The following routes, defined in App, will render components between NavBar and 
   * `DashboardSidebar`
     * `RecommendedBlogsList`
     * `Radar`
-* `dashboard/new/:postType`
+* `/dashboard/new/:postType`
   * `CreatePostForm`
