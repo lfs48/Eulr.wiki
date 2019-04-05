@@ -14,45 +14,15 @@ The following routes, defined in App, will render components between NavBar and 
 * `/signup`
   * `SignupForm`
 * `/dashboard`
-  * `PostCreationBar`
-    * `Avatar`
-    * `PostCreationItem`
+  * `DashHeader`
+    * `PostCreationBar`
+    * `PostCreationForm`
   * `PostIndex`
-    * `PostIndexItem`*
+    * `PostWrapper`
+      * `PostIndexItem`
+      * `PostEditForm`
   * `DashboardSidebar`
     * `RecommendedBlogsList`
-      * `RecommendedBlogListItem`
     * `Radar`
-* `/blog/:userId`
-  * `PostIndex`
-    * `PostIndexItem`*
-* `/blog/:userId/tagged/:tagId`
-  * `PostIndex`
-    * `PostIndexItem`*
-* `/new/:postType`
-  * `PostForm`
-    * `PostFormHeader`
-    * (post form body for relevant post type, e.g. TextPostFormBody for text posts)
-    * `PostFormFooter`
-* `/edit/:postId`
-  * `PostForm`
-    * `PostFormHeader`
-    * `EditPostFormBody`
-    * `PostFormFooter`
-* `/reblog/:postId`
-    * `PostFormHeader`
-    * `ReblogPostFormBody`
-    * `PostFormFooter`
-* `/tagged/:tagId`
-  * `PostIndex`
-    * `PostIndexItem`*
-
-*Anatomy of a `PostIndexItem`:
-  * `PostIndexItem`
-    * `Avatar`
-    * `PostHeader`
-    * `PostContent`
-    * `PostFooter`
-      * `PostControls`
-      * `PostNoteIndex`
-        * `PostNoteItem`
+* `dashboard/new/:postType`
+  * `CreatePostForm`
